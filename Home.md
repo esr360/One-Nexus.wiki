@@ -25,7 +25,7 @@
 
 > For interactive demos, visit the [One-Nexus Website](#TODO)
 
-## Table of Contents
+### Table of Contents
 
 * [Getting Started](https://github.com/esr360/One-Nexus#getting-started)
 * [Introduction](#TODO)
