@@ -1,6 +1,6 @@
 A module is a UI element which can be comprised of a `.scss` file, `.js` file and `.json` file, which can be imported into themes and configured by a theme.json file. Modules can have modifier variants as well as child components which can also have modifiers.
 
-Each module has a _private_ and _public_ name. The _private_ name is unconfigurable and used internally to access the module and its configuration, and to call the module itself. The _public_ name is used in the HTML (and hence CSS), and is configurable.
+Each module has a _private_ and _public_ name. The _private_ name is unconfigurable once defined (naturally you can always rename the definition) and used internally to access the module and its configuration, and to call the module itself. The _public_ name is used in the HTML (and hence CSS), and is configurable.
 
 All available modlues are located within the `assets/modules/` directory. One-Nexus splits the modules up into the following categories:
 
