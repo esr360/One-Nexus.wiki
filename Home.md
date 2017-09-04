@@ -14,10 +14,10 @@
 * Configure your entire project's UI from a single JSON file
 * Modular and configurable UI components
 * [Bespoke responsive grid system](https://github.com/esr360/One-Nexus#responsive-grid-system)
-* Built with Sass and ES6 (no jQuery!)
-* Handlebars templates
+* Built with Sass and Vanilla JavaScript (no jQuery!)
+* Optional Handlebars templates
 * Sass and JS unit testing
-* Over 30 prebuilt configurable UI components included
+* Over 30 prebuilt configurable UI modules included
 * Create multiple themes using your components
 * Includes everything needed to develop your project's independent front-end
 
@@ -27,13 +27,12 @@
 
 ### Table of Contents
 
-* [Getting Started](https://github.com/esr360/One-Nexus#getting-started)
-* [Introduction](#TODO)
-* [The App Layer](#TODO)
-* [UI Modules](#TODO)
-* [Themes](#TODO)
-* [Tools](#TODO)
-* [Grid System](#TODO)
-* [Templates](#TODO)
-* [Unit Testing](#TODO)
-* [Build/Grunt Tools](#TODO)
+* [Getting Started](https://github.com/esr360/One-Nexus/wiki/Tools)
+* [Introduction](https://github.com/esr360/One-Nexus/wiki/Introduction)
+* [UI Modules](https://github.com/esr360/One-Nexus/wiki/UI-Modules)
+* [Themes](https://github.com/esr360/One-Nexus/wiki/Themes)
+* [Tools](https://github.com/esr360/One-Nexus/wiki/Tools)
+* [Grid System](https://github.com/esr360/One-Nexus/wiki/Grid-System)
+* [Templates](https://github.com/esr360/One-Nexus/wiki/Templates)
+* [Unit Testing](https://github.com/esr360/One-Nexus/wiki/Unit-Testing)
+* [Build/Grunt Tools](https://github.com/esr360/One-Nexus/wiki/Build-Grunt-Tools)
