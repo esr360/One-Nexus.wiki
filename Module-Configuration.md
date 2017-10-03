@@ -1,0 +1,1 @@
+https://github.com/esr360/Synergy/wiki/Configuring-a-Module
