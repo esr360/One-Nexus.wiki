@@ -1,22 +1,21 @@
 Themes are used to create distinctly separate UI's using a combination of modules and custom configuration.
 
-By default themes exist in the `assets/themes` directory. As each theme can be comprised of multiple files, it is neccessery to create a separate directory for each theme.
+By default themes exist in the `src/themes` directory. As each theme can be comprised of multiple files, it is neccessery to create a separate directory for each theme.
 
 ```
 |-- src
-|   |-- assets
-|   |   |-- themes
-|   |   |   |-- One-Nexus
-|   |   |   |   |-- config.json
-|   |   |   |   |-- One-Nexus.js
-|   |   |   |   |-- One-Nexus.scss
+|   |-- themes
+|   |   |-- One-Nexus
+|   |   |   |-- config.json
+|   |   |   |-- One-Nexus.js
+|   |   |   |-- One-Nexus.scss
 ```
 
 Pass the `js` and `scss` files to their respective compilers and they will generate your project's UI using the configuration from the `json` file. If using the provided `Grunt` tasks, you can run `grunt theme` to do this.
 
 ### One-Nexus.js
 
-The theme's JavaScript file must first import the `app` (['assets/app.js'](#TODO)):
+The theme's JavaScript file must first import the `app` (['src/app.js'](https://github.com/esr360/One-Nexus/blob/master/src/app.js)):
 
 ```js
 import * as app from '../../app';
@@ -54,7 +53,7 @@ app.modal();
 
 ### One-Nexus.scss
 
-Like with the corresponding JavaScript file, the theme's Sass file must first import the `app` (['assets/_app.scss'](#TODO)):
+Like with the corresponding JavaScript file, the theme's Sass file must first import the `app` (['src/_app.scss'](https://github.com/esr360/One-Nexus/blob/master/src/_app.scss)):
 
 ```scss
 @import '../../app';
@@ -151,7 +150,7 @@ app.carousel();
 
 Understanding that configuration can be passed to modules in this way opens up the explanation as to how modules will use any custom configuration that exists in `config.json`.
 
-When a module is called without any options passed to it, it will search for the global `app` object. In Sass, this object is created by [Sass-JSON-Vars](#TODO) when `config.json` is imported (`@import './config.json'`), and accessible by the `$app` variable (the variable name is determined by the first key in the JSON object, which in the case for One-Nexus is `app`). Having access to this variable allows it to be searched for configuration. Specifically, this is handled by [Synergy's `custom` function](#TODO):
+When a module is called without any options passed to it, it will search for the global `app` object. In Sass, this object is created by [Sass-JSON-Vars](https://github.com/vigetlabs/sass-json-vars) when `config.json` is imported (`@import './config.json'`), and accessible by the `$app` variable (the variable name is determined by the first key in the JSON object, which in the case for One-Nexus is `app`). Having access to this variable allows it to be searched for configuration. Specifically, this is handled by the [`custom` function](https://github.com/esr360/One-Nexus/blob/master/src/tools/scss/_custom.scss):
 
 ```scss
 @function custom($module) {
