@@ -18,7 +18,7 @@ Some of the core features of Kayzen-GS include:
 
 All examples from the [Kayzen-GS Examples](http://kayzen.gs/) page come included with One-Nexus.
 
-The grid system exists in One-Nexus as a [Utility Module](#TODO). This module is essentially a wrapper around Kayzen-GS, so accepts the same options as [Kayzen-GS](https://github.com/esr360/Kayzen-GS/blob/master/README.md#custom-configuration).
+The grid system exists in One-Nexus as a [Utility Module](https://github.com/esr360/One-Nexus/tree/master/src/modules/utilities/grid). This module is essentially a wrapper around Kayzen-GS, so accepts the same options as [Kayzen-GS](https://github.com/esr360/Kayzen-GS/blob/master/README.md#custom-configuration).
 
 The following options can be passed to the Grid module:
 
@@ -357,7 +357,7 @@ You can also use numeric values for the width:
 }
 ```
 
-Using the fractions from the [Configuration](#TODO) you can substitue writing the fraction numbers for the fraction name like so:
+Using the fractions from the [Configuration](https://github.com/esr360/One-Nexus/blob/master/src/modules/utilities/grid/grid.json#L33) you can substitute writing the fraction numbers for the fraction name like so:
 
 ```scss
 .portfolio-item {
