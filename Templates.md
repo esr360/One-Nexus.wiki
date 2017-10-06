@@ -1,4 +1,4 @@
-One-Nexus comes with some sample Handlebars templates to get started (located in the `templates` directory), using [Assemble](https://assemble.io/docs/Home.html) to compile them (incorporated by the [Grunt build tasks](#TODO)).
+One-Nexus comes with some sample Handlebars templates to get started (located in the `templates` directory), using [Assemble](https://assemble.io/docs/Home.html) to compile them (incorporated by the [Grunt build tasks](https://github.com/esr360/One-Nexus/wiki/Build-Grunt-Tools)).
 
 ### Helpers
 
@@ -111,15 +111,11 @@ The Base layout extends the above `core` layout, and includes all global modules
         </tr>
         <tr>
             <td>header</td>
-            <td>Options to pass to the [Header partial](#TODO)</td>
+            <td>Options to pass to the <a href="https://github.com/esr360/One-Nexus/blob/master/templates/partials/header.hbs">Header partial</a></td>
         </tr>
         <tr>
             <td>billboard</td>
-            <td>Options to pass to the [Billboard partial](#TODO) - set to `false` to disable</td>
-        </tr>
-        <tr>
-            <td>container</td>
-            <td>Options to pass to the [Container partial](#TODO) - set to `false` to not wrap content in a `container`</td>
+            <td>Options to pass to the <a href="https://github.com/esr360/One-Nexus/blob/master/templates/partials/billboard.hbs">Billboard partial</a> - set to `false` to disable</td>
         </tr>
         <tr>
             <td>breadcrumb</td>
@@ -149,11 +145,11 @@ One-Nexus provides just a single starting page: `index.hbs`. It is a basic page 
 
 To pass custom YAML to a partial/module on a per-page basis, add the values to the page's YAML Front Matter (YFM).
 
-> Add [Modifiers](#TODO) to a module by passing them to the `modifiers` option in the YFM
+> Add [Modifiers](https://github.com/esr360/One-Nexus/blob/master/templates/layouts/base.hbs#L5) to a module by passing them to the `modifiers` option in the YFM
 
 #### Header
 
-> For available modifiers, see the [Header Module documentation](#TODO)
+> For available modifiers, see the [Header Module documentation](https://github.com/esr360/One-Nexus/tree/master/src/modules/objects/header)
 
 ```yaml
 header:
@@ -169,7 +165,7 @@ Include in Handlebars template:
 
 #### Billboard
 
-> For available modifiers, see the [Billboard Module documentation](#TODO)
+> For available modifiers, see the [Billboard Module documentation](https://github.com/esr360/One-Nexus/tree/master/src/modules/objects/billboard)
 
 ```yaml
 billboard:
@@ -195,7 +191,7 @@ Include in Handlebars template:
 
 #### Footer
 
-> For available modifiers, see the [Footer Module documentation](#TODO)
+> For available modifiers, see the [Footer Module documentation](https://github.com/esr360/One-Nexus/tree/master/src/modules/objects/footer)
 
 ```yaml
 header:
