@@ -77,6 +77,8 @@ Synergy('myModule', myModule => {
 }
 ```
 
+##### Alternatively
+
 ```js
 {
     "myModule": {
@@ -84,6 +86,14 @@ Synergy('myModule', myModule => {
             ...
         }
     }
+}
+```
+
+If your module's `scss` includes your component, you can pass just the component's name as a key: 
+
+```scss
+@include module('myModule') {
+    @include component('myComponent');
 }
 ```
 
