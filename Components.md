@@ -28,7 +28,7 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 
 ### JavaScript
 
-```html
+```js
 Synergy('myModule', myModule => {
     myModule.component('myComponent', () => {
         ...
