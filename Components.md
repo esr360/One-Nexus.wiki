@@ -50,6 +50,13 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
         ...
     )
 ));
+```
+
+##### Output
+
+```css
+.myModule_myComponent, [class*="myModule_myComponent-"] {
+    ...
 }
 ```
 
