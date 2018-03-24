@@ -32,6 +32,8 @@ One-Nexus supports nested components following the pattern of `myModule_componen
 }
 ```
 
+##### Alternatively
+
 ```scss
 @include module('myModule', (
     component('myComponent'): (
