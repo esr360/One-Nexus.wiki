@@ -1,5 +1,7 @@
 One-Nexus modules follow the naming convention `module_component-modifier`, and are created using [Synergy](https://github.com/esr360/Synergy).
 
+One-Nexus supports nested components following the pattern of `myModule_component_subComponent`, but it is recommended to avoid this where possible.
+
 ### HTML
 
 ```html
@@ -16,24 +18,6 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 <Module name='myModule'>
     <Component name='myComponent'>...</Component>
 </Module>
-```
-
-#### Custom module name
-
-> Set an alternative module name for a Component
-
-```jsx
-<Module name='myModule'>
-    <Component module='fooBar' name='myComponent'>...</Component>
-</Module>
-```
-
-##### Output
-
-```html
-<div class="myModule">
-    <div class="fooBar_myComponent'>...</div>
-</div>
 ```
 
 ### Sass
