@@ -1,6 +1,16 @@
 One-Nexus modules follow the naming convention `module_component-modifier`, and are created using [Synergy](https://github.com/esr360/Synergy).
 
+### HTML
+
+```html
+<div class="myModule">
+    <div class="myModule_myComponent'>...</div>
+</div>
+```
+
 ### React
+
+The `Component` React component is available in the global scope, and must be used within a `Module` component.
 
 ```jsx
 <Module name='myModule'>
@@ -8,11 +18,21 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 </Module>
 ```
 
-### HTML
+#### Custom module name
+
+> Set an alternative module name for a Component
+
+```jsx
+<Module name='myModule'>
+    <Component module='fooBar' name='myComponent'>...</Component>
+</Module>
+```
+
+##### Output
 
 ```html
 <div class="myModule">
-    <div class="myModule_myComponent'>...</div>
+    <div class="fooBar_myComponent'>...</div>
 </div>
 ```
 
