@@ -38,7 +38,7 @@ Synergy('myModule', myModule => {
 
 ### Configuration
 
-```json
+```js
 {
     "myModule": {
         "component('myComponent')": {
@@ -48,7 +48,7 @@ Synergy('myModule', myModule => {
 }
 ```
 
-```json
+```js
 {
     "myModule": {
         "_myComponent": {
@@ -58,7 +58,7 @@ Synergy('myModule', myModule => {
 }
 ```
 
-```json
+```js
 {
     "myModule": {
         "myComponent": {
