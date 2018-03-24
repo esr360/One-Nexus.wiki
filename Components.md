@@ -10,6 +10,8 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 
 ### React
 
+> [More info](https://github.com/esr360/Synergy/wiki/Render-Components)
+
 ```jsx
 <Module name='myModule'>
     <Component name='myComponent'>...</Component>
@@ -36,6 +38,8 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 
 ### Sass
 
+> [More info](https://github.com/esr360/Synergy/wiki/Sass-Mixin-–-Component)
+
 ```scss
 @include module('myModule') {
     @include component('myComponent') {
@@ -61,6 +65,8 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 ```
 
 ### JavaScript
+
+> [More info](https://github.com/esr360/Synergy/wiki/JavaScript#method---componentcomponent-operator)
 
 ```js
 Synergy('myModule', myModule => {
