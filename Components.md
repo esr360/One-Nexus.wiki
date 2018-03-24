@@ -10,8 +10,6 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 
 ### React
 
-The `Component` React component is available in the global scope, and must be used within a `Module` component.
-
 ```jsx
 <Module name='myModule'>
     <Component name='myComponent'>...</Component>
