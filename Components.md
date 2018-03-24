@@ -44,6 +44,15 @@ One-Nexus modules follow the naming convention `module_component-modifier`, and 
 }
 ```
 
+```scss
+@include module('myModule', (
+    component('myComponent'): (
+        ...
+    )
+));
+}
+```
+
 ### JavaScript
 
 ```js
@@ -55,6 +64,8 @@ Synergy('myModule', myModule => {
 ```
 
 ### Configuration
+
+> Components styles can be applied by passing them via configuration (learn more about module configuration)[#TODO]
 
 ```js
 {
