@@ -23,14 +23,14 @@ To style a module, you can pass CSS values as configuration ([learn more about m
 }
 ```
 
-### Styling a component
+#### Styling a component
 
 > See the [`Components` section](Components#configuration)
 
-### Styling a modifier
+#### Styling a modifier
 
 > See the [`Modifiers` section](Modifiers#configuration)
 
-## Module structure (layout & position)
+### Module structure (layout & position)
 
 Whilst it is certainly possible to pass layout and structural CSS to a module through configuration, it is not recommended.
