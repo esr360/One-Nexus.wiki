@@ -64,7 +64,7 @@ Synergy('myModule', myModule => {
 
 ### Configuration
 
-> Components styles can be applied by passing them via configuration ([learn more about module configuration](#TODO))
+> Component styles can be applied by passing them via configuration ([learn more about module configuration](#TODO))
 
 ```js
 {
