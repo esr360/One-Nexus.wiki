@@ -7,7 +7,7 @@ A module's default configuration is defined in a module JSON file (e.g. [ui/modu
 
 ### {module}.json
 
-To edit a module's default configuration, change the value's within its JSON file (e.g. [ui/modules/accordion/accordion.json](#TODO)):
+To edit a module's default configuration, change the values within its JSON file (e.g. [ui/modules/accordion/accordion.json](#TODO)):
 
 ```js
 {
