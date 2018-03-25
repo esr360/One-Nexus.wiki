@@ -43,3 +43,31 @@ function toggle(params) {
 If you are not using React, you can call any module interaction anytime after the DOM has loaded using `UI[module]()[interaction](params)` (e.g. `UI.accordion().toggle(params)`).
 
 ### React
+
+```jsx
+import defaults from './accordion.json';
+
+export default class Accordion extends React.Component {
+    // Methods
+    toggle() {}
+
+    render() {
+        return (
+            <Module {...this.props}>
+                {this.props.panels.map(({title, content, active}, index) => (
+                    <Component name='section' key={index}>
+                        <Component name='title' onClick={this.toggle}>
+                            ...
+                        </Component>
+                        <Component name='content'>{content}</Component>
+                    </Component>
+                ))}
+            </Module>
+        )
+    }
+}
+
+Accordion.defaultProps = {
+    name: defaults.accordion.name
+};
+```
