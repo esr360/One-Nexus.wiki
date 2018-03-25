@@ -116,11 +116,11 @@ class Accordion extends React.Component {
 
     componentWillMount() {
         this.config = global.UI.config.accordion;
-
-        // `this.config` returns the merged configuration from all levels
     }
 
     render() {
+        // `this.config` returns the merged configuration from all levels
+
         ...
     }
 
