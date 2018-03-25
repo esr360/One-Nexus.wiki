@@ -6,6 +6,6 @@ Many One-Nexus modules do not have any interactions, but for those that do, they
 
 ### Window.document
 
-If you are not using React, you can call any module interaction anytime after the DOM has loaded using `UI[module][interaction]()` (e.g. `UI.accordion.toggle()`).
+If you are not using React, you can call any module interaction anytime after the DOM has loaded using `UI[module][interaction](params)` (e.g. `UI.accordion.toggle(params)`).
 
 ### React
