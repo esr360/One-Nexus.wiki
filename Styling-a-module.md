@@ -26,3 +26,5 @@ To style a module, you can pass CSS values as configuration ([learn more about m
 > See the [`Components` section](Components#configuration)
 
 ### Styling a modifier
+
+> See the [`Modifiers` section](Modifiers#configuration)
