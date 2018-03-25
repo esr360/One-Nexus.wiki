@@ -80,6 +80,8 @@ A module's configuration is accessible from its corresponding `.scss`, `.js` and
 
 ### Scss
 
+Use the `this()` helper function to get a module's configuration value:
+
 ```scss
 @import 'accordion.json';
 
@@ -89,6 +91,8 @@ A module's configuration is accessible from its corresponding `.scss`, `.js` and
     $accordion: config($accordion, $custom);
 
     // `$accordion` returns the merged configuration from all levels
+
+    $value: this('key') // equivalent to `$value: map-get($accordion, 'key')`;
 
     ...
 
