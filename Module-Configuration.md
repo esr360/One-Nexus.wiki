@@ -105,6 +105,7 @@ function accordion(custom) {
     ...
 
 }
+```
 
 ### JSX
 
