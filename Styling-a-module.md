@@ -7,7 +7,7 @@ To style a module, you can pass CSS values as configuration ([learn more about m
 ```js
 {
     "myModule": {
-        "height": "10px",
+        "font-size": "14px",
         "background-color": "#424242",
         "some-other-property": true
     }
@@ -18,8 +18,8 @@ To style a module, you can pass CSS values as configuration ([learn more about m
 
 ```css
 .myModule, [class*="myModule-"] {
-    height: 10px,
-    background-color: #424242
+    font-size: 14px;
+    background-color: #424242;
 }
 ```
 
