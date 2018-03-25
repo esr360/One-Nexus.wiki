@@ -1,7 +1,7 @@
 * [Getting Started](https://github.com/esr360/One-Nexus/wiki/Getting-Started)
 * [UI Modules](https://github.com/esr360/One-Nexus/wiki/UI-Modules)
 * [Creating a module]()
-* [Configuring a module]()
+* [Module Configuration]()
 * [Styling a module]()
 * [Module interactions]()
 * [Rendering a module]()
