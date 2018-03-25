@@ -1,4 +1,4 @@
-One-Nexus modules follow the naming convention module_component-modifier, and are created using [Synergy](https://github.com/esr360/Synergy).
+One-Nexus modules follow the naming convention `module_component-modifier`, and are created using [Synergy](https://github.com/esr360/Synergy).
 
 > A module can have any number of modifiers applied
 
