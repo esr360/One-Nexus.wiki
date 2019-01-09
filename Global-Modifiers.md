@@ -1,1 +1,0 @@
-Global modifiers are modifiers that can be applied to any module without being specifically defined.
