@@ -10,21 +10,21 @@ All available modlues are located within the `assets/modules/` directory. One-Ne
 
 _Elements_ are the more abstract UI modules which serve no set purpose or function.
 
-* [Accordions](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/accordions)
-* [Alert-Bars](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/alert-bars)
-* [Blockquotes](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/blockquotes)
-* [Buttons](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/buttons)
-* [Carousels](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/carousels)
-* [Forms](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/forms)
-* [Headings](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/headings)
-* [Images](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/images)
-* [Lists](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/lists)
-* [Modals](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/modals)
-* [Progress-Bars](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/progress-bars)
-* [Tables](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/tables)
-* [Tabs](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/tabs)
-* [Tooltips](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/tooltips)
-* [Wells](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/wells)
+* [Accordions](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/accordion)
+* [Alert-Bars](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/alert-bar)
+* [Blockquotes](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/blockquote)
+* [Buttons](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/button)
+* [Carousels](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/carousel)
+* [Forms](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/form)
+* [Headings](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/heading)
+* [Images](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/image)
+* [Lists](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/list)
+* [Modals](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/modal)
+* [Progress-Bars](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/progress-bar)
+* [Tables](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/table)
+* [Tabs](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/tab)
+* [Tooltips](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/tooltip)
+* [Wells](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/elements/well)
 
 ### Objects
 
