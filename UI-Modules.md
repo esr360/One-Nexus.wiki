@@ -34,7 +34,7 @@ _Objects_ are the larger and more specific modules which generally serve a set f
 * [Breadcrumb](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/breadcrumb)
 * [Dropdown](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/dropdown)
 * [Footer](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/footer)
-* [Google-Map](https://github.com/esr360/One-Nexus/tree/master/ui/src/modules/objects/google-map)
+* [Google-Map](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/google-map)
 * [Header](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/header)
 * [Logo](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/logo)
 * [Navigation](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/objects/navigation)
@@ -49,7 +49,7 @@ _Objects_ are the larger and more specific modules which generally serve a set f
 _Utilities_ are everything else; modules which serve to ehance and compliment the other modules.
 
 * [Colors](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/utilities/colors)
-* [Container](https://github.com/esr360/One-Nexus/tree/master/ui/src/modules/utilities/container)
+* [Container](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/utilities/container)
 * [Core](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/utilities/core)
 * [Grid](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/utilities/grid)
 * [Helpers](https://github.com/esr360/One-Nexus/tree/master/src/ui/modules/utilities/helpers)
